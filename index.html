@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blossom Planner</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              pastel: {
+                pink: 'var(--color-primary-light)',
+                darkPink: 'var(--color-primary)',
+                rose: 'var(--color-accent)',
+                lavender: 'var(--color-secondary-light)',
+                mint: '#d1fae5',
+                blue: '#dbeafe',
+                cream: 'var(--color-bg)',
+                text: 'var(--color-text)' 
+              }
+            },
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            }
+          }
+        }
+      }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      :root {
+        --color-primary-light: #ffe4e6;
+        --color-primary: #fda4af;
+        --color-accent: #fb7185;
+        --color-secondary-light: #e9d5ff;
+        --color-bg: #fff1f2;
+        --color-text: #881337;
+      }
+
+      body {
+        font-family: 'Quicksand', sans-serif;
+        background-color: var(--color-bg); 
+      }
+      
+      /* Themes */
+      .theme-sakura {
+        --color-primary-light: #ffe4e6;
+        --color-primary: #fda4af;
+        --color-accent: #fb7185;
+        --color-secondary-light: #e9d5ff;
+        --color-bg: #fff1f2;
+        --color-text: #881337;
+      }
+
+      .theme-mint {
+        --color-primary-light: #d1fae5;
+        --color-primary: #6ee7b7;
+        --color-accent: #10b981;
+        --color-secondary-light: #cffafe;
+        --color-bg: #f0fdf4;
+        --color-text: #064e3b;
+      }
+
+      .theme-lavender {
+        --color-primary-light: #f3e8ff;
+        --color-primary: #d8b4fe;
+        --color-accent: #a855f7;
+        --color-secondary-light: #fae8ff;
+        --color-bg: #faf5ff;
+        --color-text: #581c87;
+      }
+
+      .theme-gold {
+        --color-primary-light: #fef3c7;
+        --color-primary: #fcd34d;
+        --color-accent: #f59e0b;
+        --color-secondary-light: #ffedd5;
+        --color-bg: #fffbeb;
+        --color-text: #78350f;
+      }
+
+      /* Custom scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        height: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--color-primary-light); 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--color-primary); 
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: var(--color-accent); 
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "lucide-react": "https://esm.sh/lucide-react@^0.562.0",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "framer-motion": "https://esm.sh/framer-motion@^12.23.26",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@google/genai": "https://esm.sh/@google/genai@^1.34.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
